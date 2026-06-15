@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <script src="projeto.js" defer></script>
+    <link rel="stylesheet" href="projeto.css">
+
+    <title>Sabor da Terra</title>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+
+            
+              <div class="logo_topo">
+                <a href="index.html">
+                <img src="sabor_da_terra_1000.ico" alt="Imagem Maior">
+                
+            </div>
+
+            <div class="logo_home">
+                </a>
+                <a href="index.html">
+                <img src="home.jpg" alt="home">
+                </a>
+            </div>
+
+           
+            <div class="pesquisa">
+
+    <img src="lupa3.ico" alt="Lupa" width="30" height="30">
+
+    <input
+        type="text"
+        id="campo-pesquisa"
+        placeholder="Digite o nome do produto"
+    >
+
+    <button onclick="PesquisarProduto()">
+        Pesquisar
+    </button>
+
+</div>
+
+            
+            <div class="menu_direita">
+
+                <div class="item-menu">
+                    <img src="trolly.ico" alt="Carrinho Ico" width="30" height="30">
+                    <a href="meu_carrinho.html" class="bolha-verde">MEU CARRINHO</a>
+                </div>
+
+                <div class="item-menu">
+                    <img src="me.ico" alt="Minha Conta Ico" width="30" height="30">
+                    <a href="minha_conta.html" class="bolha-verde">MINHA CONTA</a>
+                </div>
+
+            </div>
+
+        </nav>
+
+
+        <ul class="lista-horizontal">
+        <li class="lista_colorida"><a href="promocoes.html">PROMOÇÕES</a></li>
+        <li id="todos_produtos_lista"><a href="todos_produtos.html">TODOS PRODUTOS</a></li>
+        <li id="verdura"><a href="verdura.html">VERDURAS</a></li>
+        <li id="fruta"><a href="fruta.html">FRUTAS</a></li>
+        <li id="legume"><a href="legume.html">LEGUMES</a></li>
+        <li id="cogumelo"><a href="cogumelo.html">COGUMELOS</a></li>
+        <li id="ovo"><a href="ovo.html">OVOS</a></li>
+        <li id="cafe/cha"><a href="cafe_cha.html">CAFÉS/CHÁS</a></li>
+        <li id="chocolate"><a href="chocolate.html">CHOCOLATES</a></li>
+        <li id="queijo"><a href="queijo.html">QUEIJOS</a></li>
+        <li id="vinho"><a href="vinho.html">VINHOS</a></li>
+        <li id="outros"><a href="outros.html">OUTROS</a></li>
+        </ul>
+
+
+    </header>
+
+    <br>
+
+    <div>
+    <h3 id="todos_produtos">TODOS OS PRODUTOS</h3>
+    </div>
+
+<br>
+<br>
+
+<main>
+    <div class="coluna">
+
+    
+        <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Alface a Unidade', 6, 'alface_300.png')">
+            
+            <picture>
+
+                <img src="alface_300.png" alt="Alface" class="produto-img">
+
+            </picture>
+
+            
+            <span class="texto-btn">Alface a Unidade, R$6</span>
+            
+            </button>
+        </div>
+
+        <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Abacate o Quilo', 8, './NOVAS_IMAGENS_SITE/abacate_300.png')">
+            
+            <img src="./NOVAS_IMAGENS_SITE/abacate_300.png" alt="Abacate" class="produto-img">
+            <span class="texto-btn">Abacate o Quilo, R$8</span>
+            
+            </button>
+        </div>
+
+        <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Abobrinha o Quilo', 9, './NOVAS_IMAGENS_SITE/abobrinha_300.png')">
+            
+            <img src="./NOVAS_IMAGENS_SITE/abobrinha_300.png" alt="Abobrinha" class="produto-img">
+            <span class="texto-btn">Abobrinha o Quilo, R$9</span>
+            
+            </button>
+        </div>
+
+        
+
+        <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Brocolis a Unidade', 8, './IMAGENS_SITE/brocolis_300.png')">
+            <img src="./IMAGENS_SITE/brocolis_300.png" alt="Brocolis" class="produto-img">
+            <span class="texto-btn">Brocolis a Unidade, R$8</span>
+            </button>
+        </div>
+
+        <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Banana o Quilo', 9, './NOVAS_IMAGENS_SITE/banana_300.png')">
+            <img src="./NOVAS_IMAGENS_SITE/banana_300.png" alt="Banana" class="produto-img">
+            <span class="texto-btn">Banana o Quilo, R$9</span>
+            </button>
+        </div>
+
+         <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Batata Inglesa o Quilo', 12, './NOVAS_IMAGENS_SITE/batata_inglesa_300.png')">
+            <img src="./NOVAS_IMAGENS_SITE/batata_inglesa_300.png" alt="Batata Inglesa" class="produto-img">
+            <span class="texto-btn">Batata Inglesa o Quilo, R$12</span>
+            </button>
+        </div>
+
+        <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Beterraba o Quilo', 6, './NOVAS_IMAGENS_SITE/beterraba_300.png')">
+            <img src="./NOVAS_IMAGENS_SITE/beterraba_300.png" alt="Beterraba" class="produto-img">
+            <span class="texto-btn">Beterraba o Quilo, R$6</span>
+            </button>
+        </div>
+
+        <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Cafe Natural 250G', 30, './IMAGENS_SITE/cafe_300.png')">
+            <img src="./IMAGENS_SITE/cafe_300.png" alt="Cafe Natural" class="produto-img">
+            <span class="texto-btn">Cafe Natural 250G, R$30</span>
+            </button>
+        </div>
+
+        <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Cafe Especial 250G', 70, './NOVAS_IMAGENS_SITE2/cafe_especial_300.png')">
+            <img src="./NOVAS_IMAGENS_SITE2/cafe_especial_300.png" alt="Cafe Especial" class="produto-img">
+            <span class="texto-btn">Cafe Especial 250G, R$70</span>
+            </button>
+        </div>
+
+        <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Cafe Organico 250G', 35, './NOVAS_IMAGENS_SITE2/cafe_organico_300.png')">
+            <img src="./NOVAS_IMAGENS_SITE2/cafe_organico_300.png" alt="Cafe Organico" class="produto-img">
+            <span class="texto-btn">Cafe Organico 250G, R$35</span>
+            </button>
+        </div>
+
+
+         <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Cebola o Quilo', 4, './NOVAS_IMAGENS_SITE/cebola_300.png')">
+            <img src="./NOVAS_IMAGENS_SITE/cebola_300.png" alt="Cebola" class="produto-img">
+            <span class="texto-btn">Cebola o Quilo, R$4</span>
+            </button>
+        </div>
+
+        <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Cha Verde 150G', 32, './NOVAS_IMAGENS_SITE/cha_verde_300.png')">
+            <img src="./NOVAS_IMAGENS_SITE/cha_verde_300.png" alt="Cha Verde" class="produto-img">
+            <span class="texto-btn">Cha Verde 150G, R$32</span>
+            </button>
+        </div>
+
+
+        <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Chocolate 80G', 45, './IMAGENS_SITE/chocolate_300.png')">
+            <img src="./IMAGENS_SITE/chocolate_300.png" alt="Chocolate" class="produto-img">
+            <span class="texto-btn">Chocolate 80G, R$45</span>
+            </button>
+        </div>
+
+         <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Chocolate Amargo 70% 85G ', 16, './NOVAS_IMAGENS_SITE2/chocolate_amargo_300.png')">
+            <img src="./NOVAS_IMAGENS_SITE2/chocolate_amargo_300.png" alt="Chocolate Amargo" class="produto-img">
+            <span class="texto-btn">Chocolate Amargo 70% 85G, R$16</span>
+            </button>
+        </div>
+
+        <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Chocolate Ao Leite 80G ', 7, './NOVAS_IMAGENS_SITE2/chocolate_ao_leite_300.png')">
+            <img src="./NOVAS_IMAGENS_SITE2/chocolate_ao_leite_300.png" alt="Chocolate Ao Leite" class="produto-img">
+            <span class="texto-btn">Chocolate Ao Leite 80G, R$7</span>
+            </button>
+        </div>
+
+        <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Chocolate Com Nozes 100G', 30, './NOVAS_IMAGENS_SITE2/chocolate_com_nozes_300.png')">
+            <img src="./NOVAS_IMAGENS_SITE2/chocolate_com_nozes_300.png" alt="Chocolate Com Nozes" class="produto-img">
+            <span class="texto-btn">Chocolate Com Nozes 100G, R$30</span>
+            </button>
+        </div>
+
+        <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Chocolate Crocante 80G', 12, './NOVAS_IMAGENS_SITE2/chocolate_crocante_300.png')">
+            <img src="./NOVAS_IMAGENS_SITE2/chocolate_crocante_300.png" alt="Chocolate Crocante" class="produto-img">
+            <span class="texto-btn">Chocolate Crocante 80G, R$12</span>
+            </button>
+        </div>
+
+        <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Chocolate Importado 300G', 110, './NOVAS_IMAGENS_SITE2/chocolate_importado_300.png')">
+            <img src="./NOVAS_IMAGENS_SITE2/chocolate_importado_300.png" alt="Chocolate Importado" class="produto-img">
+            <span class="texto-btn">Chocolate Importado 300G, R$110</span>
+            </button>
+        </div>
+
+        <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Chocolate Meio Amargo 90G', 12, './NOVAS_IMAGENS_SITE2/chocolate_meio_amargo_300.png')">
+            <img src="./NOVAS_IMAGENS_SITE2/chocolate_meio_amargo_300.png" alt="Chocolate Meio Amargo" class="produto-img">
+            <span class="texto-btn">Chocolate Meio Amargo 90G, R$12</span>
+            </button>
+        </div>
+
+
+
+
+        <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Cogumelo Paris 300G', 21, './NOVAS_IMAGENS_SITE/cogumelo_paris_300.png')">
+            <img src="./NOVAS_IMAGENS_SITE/cogumelo_paris_300.png" alt="Cogumelo Paris" class="produto-img">
+            <span class="texto-btn">Cogumelo Paris 300G, R$21</span>
+            </button>
+        </div>
+
+         <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Cogumelo Shimeji 200G', 16, './NOVAS_IMAGENS_SITE/cogumelo_shimeji_300.png')">
+            <img src="./NOVAS_IMAGENS_SITE/cogumelo_shimeji_300.png" alt="Cogumelo Shimeji" class="produto-img">
+            <span class="texto-btn">Cogumelo Shimeji 200G, R$16</span>
+            </button>
+        </div>
+
+        <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Cogumelo Shitake 200G', 16, './NOVAS_IMAGENS_SITE/cogumelo_shitake_300.png')">
+            <img src="./NOVAS_IMAGENS_SITE/cogumelo_shitake_300.png" alt="Cogumelo Shitake" class="produto-img">
+            <span class="texto-btn">Cogumelo Shitake 200G, R$16</span>
+            </button>
+        </div>
+
+
+        
+         <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Couve Flor a Unidade', 10, './IMAGENS_SITE/couverflor_300.png')">
+            <img src="./IMAGENS_SITE/couverflor_300.png" alt="Couve Flor" class="produto-img">
+            <span class="texto-btn">Couve Flor a Unidade, R$10</span>
+            </button>
+        </div>
+
+
+        <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Chuchu o Quilo', 3, './NOVAS_IMAGENS_SITE/chuchu_300.png')">
+            <img src="./NOVAS_IMAGENS_SITE/chuchu_300.png" alt="Chuchu" class="produto-img">
+            <span class="texto-btn">Chuchu o Quilo, R$3</span>
+            </button>
+        </div>
+
+        <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Coentro 1 Maço', 6, './NOVAS_IMAGENS_SITE/coentro_300.png')">
+            <img src="./NOVAS_IMAGENS_SITE/coentro_300.png" alt="Coentro" class="produto-img">
+            <span class="texto-btn">Coentro 1 Maço, R$6</span>
+            </button>
+        </div>
+
+        <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Doce de Leite Artesanal 400G', 40, './NOVAS_IMAGENS_SITE2/doce_de_leite_300.png')">
+            <img src="./NOVAS_IMAGENS_SITE2/doce_de_leite_300.png" alt="Doce de Leite" class="produto-img">
+            <span class="texto-btn">Doce de Leite Artesanal 400G, R$40</span>
+            </button>
+        </div>
+
+
+         <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Gengibre o Quilo', 16, './NOVAS_IMAGENS_SITE2/gengibre_300.png')">
+            <img src="./NOVAS_IMAGENS_SITE2/gengibre_300.png" alt="Gengibre" class="produto-img">
+            <span class="texto-btn">Gengibre o Quilo, R$16</span>
+            </button>
+        </div>
+
+        <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Iogurte 150G', 8, './NOVAS_IMAGENS_SITE/iogurte_300.png')">
+            <img src="./NOVAS_IMAGENS_SITE/iogurte_300.png" alt="Iogurte" class="produto-img">
+            <span class="texto-btn">Iogurte 150G, R$8</span>
+            </button>
+        </div>
+
+
+        <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Kiwi o Quilo', 17, './NOVAS_IMAGENS_SITE2/kiwi_300.png')">
+            <img src="./NOVAS_IMAGENS_SITE2/kiwi_300.png" alt="Kiwi" class="produto-img">
+            <span class="texto-btn">Kiwi o Quilo, R$17</span>
+            </button>
+        </div>
+
+         <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Mamao Formosa o Quilo', 6, './NOVAS_IMAGENS_SITE2/mamao_300.png')">
+            <img src="./NOVAS_IMAGENS_SITE2/mamao_300.png" alt="Mamao Formosa" class="produto-img">
+            <span class="texto-btn">Mamao Formosa o Quilo, R$6</span>
+            </button>
+        </div>
+
+        <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Manga Palmer o Quilo', 9, './NOVAS_IMAGENS_SITE2/manga_300.png')">
+            <img src="./NOVAS_IMAGENS_SITE2/manga_300.png" alt="Manga Palmer" class="produto-img">
+            <span class="texto-btn">Manga Palmer o Quilo, R$9</span>
+            </button>
+        </div>
+
+        
+        <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Milho Bandeja', 10, './IMAGENS_SITE/milho_300.png')">
+            <img src="./IMAGENS_SITE/milho_300.png" alt="Milho" class="produto-img">
+            <span class="texto-btn">Milho Bandeja, R$10</span>
+            </button>
+        </div>
+
+
+        <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Morango Bandeja', 20, './IMAGENS_SITE/morango_300.png')">
+            <img src="./IMAGENS_SITE/morango_300.png" alt="Morango" class="produto-img">
+            <span class="texto-btn">Morango Bandeja, R$20</span>
+            </button>
+        </div>
+
+        <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Mel Unidade', 20, './NOVAS_IMAGENS_SITE/mel_300.png')">
+            <img src="./NOVAS_IMAGENS_SITE/mel_300.png" alt="Mel" class="produto-img">
+            <span class="texto-btn">Mel Unidade, R$20</span>
+            </button>
+        </div>
+        
+
+        <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Ovos Caipira 10 Unidades', 25, './IMAGENS_SITE/ovo_300_novo.png')">
+            <img src="./IMAGENS_SITE/ovo_300_novo.png" alt="Ovos Caipira 10 Unidades" class="produto-img">
+            <span class="texto-btn">Ovos Caipira 10 Unidades, R$25</span>
+            </button>
+        </div>
+
+        <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Ovos Caipira 20 Unidades', 45, './NOVAS_IMAGENS_SITE/ovos_caipira_300.png')">
+            <img src="./NOVAS_IMAGENS_SITE/ovos_caipira_300.png" alt="Ovos Caipira 20 Unidades" class="produto-img">
+            <span class="texto-btn">Ovos Caipira 20 Unidades, R$45</span>
+            </button>
+        </div>
+        
+
+        <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Pera o Quilo', 7, './NOVAS_IMAGENS_SITE/pera_300.png')">
+            <img src="./NOVAS_IMAGENS_SITE/pera_300.png" alt="Pera" class="produto-img">
+            <span class="texto-btn">Pera o Quilo, R$7</span>
+            </button>
+        </div>
+
+
+        <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Pistache o Quilo', 150, './NOVAS_IMAGENS_SITE/pistache_300.png')">
+            <img src="./NOVAS_IMAGENS_SITE/pistache_300.png" alt="Pistache" class="produto-img">
+            <span class="texto-btn">Pistache o Quilo, R$150</span>
+            </button>
+        </div>
+
+
+        <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Queijo Maturado 500G', 60, './IMAGENS_SITE/queijo_300_novo.png')">
+            <img src="./IMAGENS_SITE/queijo_300_novo.png" alt="Queijo Maturado" class="produto-img">
+            <span class="texto-btn">Queijo Maturado 500G, R$60</span>
+            </button>
+        </div>
+
+        <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Queijo Canastra 900G', 70, './NOVAS_IMAGENS_SITE2/queijo_canastra_300.png')">
+            <img src="./NOVAS_IMAGENS_SITE2/queijo_canastra_300.png" alt="Queijo Canastra" class="produto-img">
+            <span class="texto-btn">Queijo Canastra 900G, R$70</span>
+            </button>
+        </div>
+
+        <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Queijo Gorgonzola 100G', 20, './NOVAS_IMAGENS_SITE2/queijo_gorgonzola_300.png')">
+            <img src="./NOVAS_IMAGENS_SITE2/queijo_gorgonzola_300.png" alt="Queijo Gorgonzola" class="produto-img">
+            <span class="texto-btn">Queijo Gorgonzola 100G, R$20</span>
+            </button>
+        </div>
+
+        <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Queijo Provolone Defumado 300G', 30, './NOVAS_IMAGENS_SITE2/queijo_provolone_300.png')">
+            <img src="./NOVAS_IMAGENS_SITE2/queijo_provolone_300.png" alt="Queijo Provolone Defumado" class="produto-img">
+            <span class="texto-btn">Queijo Provolone Defumado 300G, R$30</span>
+            </button>
+        </div>
+        
+        <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Tomate o Quilo', 15, './IMAGENS_SITE/tomate_300_novo.png')">
+            <img src="./IMAGENS_SITE/tomate_300_novo.png" alt="Tomate" class="produto-img">
+            <span class="texto-btn">Tomate o Quilo, R$15</span>
+            </button>
+        </div>
+
+        <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Vinho Branco 375ML', 50, './NOVAS_IMAGENS_SITE2/vinho_branco_300.png')">
+            <img src="./NOVAS_IMAGENS_SITE2/vinho_branco_300.png" alt="Vinho Branco" class="produto-img">
+            <span class="texto-btn">Vinho Branco 375ML, R$50</span>
+            </button>
+        </div>
+
+        <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Vinho Rose 375ML', 70, './NOVAS_IMAGENS_SITE2/vinho_rose_300.png')">
+            <img src="./NOVAS_IMAGENS_SITE2/vinho_rose_300.png" alt="Vinho Rose" class="produto-img">
+            <span class="texto-btn">Vinho Rose 375ML, R$70</span>
+            </button>
+        </div>
+
+
+        <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Vinho Tinto', 120, './IMAGENS_SITE/vinho_300.png')">
+            <img src="./IMAGENS_SITE/vinho_300.png" alt="Vinho Tinto" class="produto-img">
+            <span class="texto-btn">Vinho Tinto, R$120</span>
+            </button>
+        </div>
+
+    </div>
+</main>
+
+<br>
+<br>
+<br>
+
+<div class="items_em_baixo">
+
+
+    <div class="pagamento-container">
+        <p><strong>Formas de Pagamento</strong></p>
+
+        <p>
+        <img src="visa_mastercard_pix.png" alt="Cartao Visa" class="cartao">
+        </p>
+
+    </div>
+
+    <div class="quem_somos">
+        <h4>Quem Somos</h4>
+
+        <p>
+        Somos uma empresa consolidada em Uberlândia há mais de 14 anos,
+        oferecendo produtos de qualidade para você.
+        </p>
+
+        <br>
+
+        <a href="./quem_somos/quem_somos.html" class="botao_quem_somos">
+        Saiba Mais
+        </a>
+    </div>
+
+    <div class="nossas_redes">
+        <p><strong>Nossas Redes</strong></p>
+
+        <p>
+        <img src="redes_sociais.png" alt="Redes" class="redes_sociais">
+        </p>
+
+        <p>
+            <strong>
+            @osabordaterra;
+            WhatsApp: (34) 555-0123.
+            </strong>
+        </p>
+    </div>
+
+</div>
+   
+
+    <footer>
+  <p>&copy; L&M Web Design. Todos Direitos Reservados.</p>
+</footer>
+
+</body>
+</html>

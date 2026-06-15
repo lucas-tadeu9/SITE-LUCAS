@@ -1,0 +1,524 @@
+/* =========================
+   RESET
+========================= */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #F7EBDB;
+    font-family: Arial, sans-serif;
+    overflow-x: hidden;
+}
+
+img{
+    max-width: 100%;
+    height: auto;
+}
+
+/* =========================
+   TOPO
+========================= */
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 15px 30px;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo_topo img{
+    width: 200px;
+}
+
+.logo_home img{
+    width: 50px;
+    
+    
+}
+
+/* =========================
+   PESQUISA
+========================= */
+
+.pesquisa{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #000;
+}
+
+.pesquisa label{
+    display: block;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.pesquisa input{
+    padding: 10px;
+    width: 250px;
+
+    border: 2px solid #dbb300;
+    border-radius: 10px;
+
+    outline: none;
+}
+
+/* =========================
+   MENU DIREITA
+========================= */
+
+.menu_direita{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.item-menu{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.bolha-verde {
+    background-color: #2e8b57;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.bolha-verde:hover{
+    background-color: #246b45;
+}
+
+/* =========================
+   MENU HORIZONTAL
+========================= */
+
+.lista-horizontal {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    background-color: rgb(146, 138, 132);
+    font-weight: bold;
+    width: 100%;
+}
+
+.lista-horizontal li {
+    padding: 15px;
+    border-right: 1px solid #bbb;
+}
+
+.lista-horizontal li:last-child {
+    border-right: none;
+}
+
+.lista_colorida a {
+    color: red;
+}
+
+/* =========================
+   BANNERS
+========================= */
+
+.vinho_promocao {
+    display: block;
+    margin: auto;
+    width: 30%;
+    border: 15px solid #2e8b57;
+}
+
+#oferta_do_dia{
+    display: block;
+    margin: auto;
+    width: 85%;
+    text-align: center;
+    color:red;
+}
+
+.oferta_do_dia{
+    display:block;
+    margin: auto;
+    width: 40%;
+}
+
+#todos_produtos{
+    text-align: center;
+    color: #000;
+}
+
+.descrição_da_oferta_do_dia{
+    text-align: center;
+    color:rgb(0, 0, 0);
+}
+
+/* =========================
+   GRID PRODUTOS
+========================= */
+
+.coluna {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+
+    padding: 20px;
+}
+
+.produto {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+}
+
+.produto img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* =========================
+   CARD PRODUTO
+========================= */
+
+.adicionar_ao_carrinho {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    width: 100%;
+
+    border: 1px solid #ddd;
+    padding: 10px;
+    border-radius: 10px;
+
+    text-align: center;
+
+    background-color: #2e8b57;
+    color: white;
+
+    transition: 0.3s;
+}
+
+.adicionar_ao_carrinho:hover{
+    background-color: #246b45;
+}
+
+.adicionar_ao_carrinho img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.adicionar_ao_carrinho span {
+    margin-top: 5px;
+    display: block;
+}
+
+.adicionar_ao_carrinho button {
+    margin-top: 10px;
+    padding: 8px;
+    cursor: pointer;
+
+    border: none;
+    border-radius: 8px;
+}
+
+/* =========================
+   GERAL
+========================= */
+
+.cartao{
+    width: 70%;
+    height: auto;
+}
+
+#todos_produtos_lista{
+    color:#000;
+}
+
+a{
+    color:#000;
+    text-decoration: none;
+}
+
+/* =========================
+   PAGAMENTO
+========================= */
+
+.pagamento-container{
+    border: 2px solid #ccc;
+    border-radius: 3px;
+    padding: 5px;
+    width: 180px;
+    background-color: #F7EBDB;
+    text-align: center;
+}
+
+.pagamento-container img{
+    width: 200px;
+}
+
+/* =========================
+   QUEM SOMOS
+========================= */
+
+.quem_somos {
+    border: 2px solid #ccc;
+    border-radius: 3px;
+    padding: 15px;
+    width: 700px;
+    max-width: 100%;
+
+    background-color: #F7EBDB;
+    text-align: center;
+
+    margin: 0 auto;
+}
+
+.botao_quem_somos {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #2e8b57;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    border: none;
+}
+
+/* =========================
+   REDES SOCIAIS
+========================= */
+
+.nossas_redes{
+    border: 2px solid #ccc;
+    border-radius: 3px;
+    padding: 10px;
+    width: 200px;
+    background-color: #F7EBDB;
+    text-align: center;
+    margin-left: auto;
+}
+
+.redes_sociais{
+    width: 200px;
+    height: auto;
+}
+
+/* =========================
+   BLOCOS INFERIORES
+========================= */
+
+.items_em_baixo {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    flex-wrap: wrap;
+
+    padding: 20px;
+}
+
+.items_em_baixo > div {
+    flex: 1 1 250px;
+    box-sizing: border-box;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background-color: #dac5bb;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* =========================
+   SECTION / ASIDE
+========================= */
+
+section{
+    display:flex;
+    gap: 20px;
+    flex: 3;
+    padding: 20px;
+}
+
+aside {
+    background-color: #246b45;
+    display: flex;
+    flex: 1;
+    padding: 15px;
+    width: 200px;
+    height: min-content;
+    border-radius: 10px;
+}
+
+.imgAside {
+    max-width: 100%;
+    height: auto;
+    margin-left: auto;
+    display: block;
+}
+
+/* =========================
+   TÍTULOS
+========================= */
+
+#todos_produtos_promocoes{
+    color:red;
+    text-align: center;
+}
+
+h3,
+h4 {
+    background-color: rgb(146, 138, 132);
+    color: white;
+    padding: 8px 18px;
+    border-radius: 25px;
+
+    font-weight: bold;
+
+    width: fit-content;
+
+    margin: 20px auto;
+    text-align: center;
+}
+
+/* =========================
+   BORDAS PROMOÇÃO
+========================= */
+
+.queijo_promocao,
+.vinho_branco_promocao,
+.queijo_provolone_defumado_promocao{
+    border: 15px solid #2e8b57;
+}
+
+/* ==================================================
+   RESPONSIVIDADE TABLET
+================================================== */
+
+@media (max-width: 1024px){
+
+    .coluna{
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .vinho_promocao{
+        width: 60%;
+    }
+
+    .oferta_do_dia{
+        width: 70%;
+    }
+
+    section{
+        flex-direction: column;
+    }
+
+    aside{
+        width: 100%;
+    }
+}
+
+/* ==================================================
+   RESPONSIVIDADE CELULAR
+================================================== */
+
+@media (max-width: 768px){
+
+    nav{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .pesquisa{
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .pesquisa input{
+        width: 100%;
+    }
+
+    .menu_direita{
+        justify-content: center;
+    }
+
+    .lista-horizontal{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .lista-horizontal li{
+        border-right: none;
+        border-bottom: 1px solid #bbb;
+        width: 100%;
+        text-align: center;
+    }
+
+    .coluna{
+        grid-template-columns: 1fr;
+    }
+
+    .vinho_promocao{
+        width: 90%;
+    }
+
+    .oferta_do_dia{
+        width: 95%;
+    }
+
+    .quem_somos{
+        width: 95%;
+    }
+
+    .nossas_redes{
+        width: 100%;
+        margin: auto;
+    }
+
+    .redes_sociais{
+        width: 100%;
+    }
+
+    .items_em_baixo{
+        flex-direction: column;
+    }
+
+    h3,
+    h4{
+        width: 90%;
+    }
+
+    section{
+        flex-direction: column;
+    }
+
+    aside{
+        width: 100%;
+    }
+
+    .pagamento-container{
+    width: 100%;
+    max-width: 250px;
+    margin: 0 auto;
+    padding: 8px;
+    font-size: 14px;}
+}

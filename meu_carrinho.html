@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <script src="meu_carrinho.js" defer></script>
+    <link rel="stylesheet" href="meu_carrinho.css">
+
+    <title>Meu Carrinho</title>
+</head>
+<body>
+    
+    <header>
+        <nav>
+
+            
+             <div class="logo_topo">
+                <a href="index.html">
+                <img src="sabor_da_terra_1000.ico" alt="Imagem Maior">
+                
+            </div>
+
+            <div class="logo_home">
+                </a>
+                <a href="index.html">
+                <img src="home.jpg" alt="home">
+                </a>
+            </div>
+
+           
+            
+
+            
+            <div class="menu_direita">
+
+                <div class="item-menu">
+                    <img src="trolly.ico" alt="Carrinho Ico" width="30" height="30">
+                    <a href="meu_carrinho.html" class="bolha-verde">MEU CARRINHO</a>
+                </div>
+
+                <div class="item-menu">
+                    <img src="me.ico" alt="Minha Conta Ico" width="30" height="30">
+                    <a href="minha_conta.html" class="bolha-verde">MINHA CONTA</a>
+                </div>
+
+            </div>
+
+        </nav>
+
+
+
+    </header>
+
+
+
+        <main class="carrinho-container">
+
+    <h1>Produtos</h1>
+
+    <div id="lista-carrinho">
+
+
+            <div class="quantidade">
+
+    <button onclick="diminuirQuantidade(${index})">-</button>
+
+    <span>${item.quantidade}</span>
+
+    <button onclick="aumentarQuantidade(${index})">+</button>
+
+</div>
+    </div>
+
+    <div class="resumo-carrinho">
+
+    <h2>
+        Frete para a cidade de Uberlândia é universal e tem o valor único de R$10.
+    </h2>
+
+
+    <h2>
+        Total: R$ <span id="total">25,00</span>
+    </h2>
+
+</div>
+
+<br>
+<br>
+
+
+</main>
+
+         <footer>
+            <p>&copy; L&M Web Design. Todos Direitos Reservados.</p>
+        </footer>
+
+</body>
+</html>
+
+
+</body>
+</html>

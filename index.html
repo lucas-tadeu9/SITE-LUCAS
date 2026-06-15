@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <script src="projeto.js" defer></script>
+    <link rel="stylesheet" href="projeto.css">
+
+    <title>Sabor da Terra</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+
+            
+            <div class="logo_topo">
+                <a href="index.html">
+                <img src="sabor_da_terra_1000.ico" alt="Imagem Maior">
+                
+            </div>
+
+            <div class="logo_home">
+                </a>
+                <a href="index.html">
+                <img src="home.jpg" alt="home">
+                </a>
+            </div>
+
+
+           
+            <div class="pesquisa">
+
+    <img src="lupa3.ico" alt="Lupa" width="30" height="30">
+
+    <input
+        type="text"
+        id="campo-pesquisa"
+        placeholder="Digite o nome do produto"
+    >
+
+    <button onclick="PesquisarProduto()">
+        Pesquisar
+    </button>
+
+</div>
+
+            
+            <div class="menu_direita">
+
+                <div class="item-menu">
+                    <img src="trolly.ico" alt="Carrinho Ico" width="30" height="30">
+                    <a href="meu_carrinho.html" class="bolha-verde">MEU CARRINHO</a>
+                </div>
+
+                <div class="item-menu">
+                    <img src="me.ico" alt="Minha Conta Ico" width="30" height="30">
+                    <a href="minha_conta.html" class="bolha-verde">MINHA CONTA</a>
+                </div>
+
+            </div>
+
+        </nav>
+        <nav>
+
+
+           <ul class="lista-horizontal">
+        <li class="lista_colorida"><a href="promocoes.html">PROMOÇÕES</a></li>
+        <li id="todos_produtos_lista"><a href="todos_produtos.html">TODOS PRODUTOS</a></li>
+        <li id="verdura"><a href="verdura.html">VERDURAS</a></li>
+        <li id="fruta"><a href="fruta.html">FRUTAS</a></li>
+        <li id="legume"><a href="legume.html">LEGUMES</a></li>
+        <li id="cogumelo"><a href="cogumelo.html">COGUMELOS</a></li>
+        <li id="ovo"><a href="ovo.html">OVOS</a></li>
+        <li id="cafe/cha"><a href="cafe_cha.html">CAFÉS/CHÁS</a></li>
+        <li id="chocolate"><a href="chocolate.html">CHOCOLATES</a></li>
+        <li id="queijo"><a href="queijo.html">QUEIJOS</a></li>
+        <li id="vinho"><a href="vinho.html">VINHOS</a></li>
+        <li id="outros"><a href="outros.html">OUTROS</a></li>
+        </ul>
+            
+        </nav>
+
+    </header>
+
+    <br>
+
+    <section>
+    
+        <div id="oferta_do_dia" class="oferta_do_dia">
+
+           
+            <h3 >PROMOÇÃO DO DIA</h3>
+
+
+            <br>
+            
+            <picture>
+            
+                <img 
+                src="./IMAGENS_SITE/vinho_300.png" 
+                srcset="./IMAGENS_SITE/vinho_700.png, ./IMAGENS_SITE/vinho_1000.png"
+                sizes="(max-width: 1000px, 700px, 300px)"
+                alt="Promoção Do Dia" 
+                class="vinho_promocao"
+                onclick="adicionarAoCarrinho('Vinho Tinto', 120, './IMAGENS_SITE/vinho_300.png')"
+                style="cursor: pointer;">
+            </picture>
+
+            <br>
+            <br>
+
+            <h4 id="descrição_da_oferta_do_dia">
+                Vinho tinto, artesanal, 14% teor alcoólico. R$150.
+            </h4>
+        
+
+
+            <aside>
+            <div>
+                <a href="https://edona.com.br/products/sacola-oxi-biodegradavel-impressa-38x50-altaplast-com-1-000-unidades?srsltid=AfmBOorskHzEYUJST2dQby2K_96eVcWoYJZSaMqP7-erCoWjqr1HTqTd">
+                <img class="imgAside"  src="SACOLA OXI_BIODEGRADÁVEL 300.png" alt="Sacola Oxi-biodegradável">
+                </a>
+            </div>
+            </aside>
+
+
+
+
+        </div>
+    
+    
+    
+        
+    </section>
+    
+
+
+<div class="items_em_baixo">
+
+
+    <div class="pagamento-container">
+        <p><strong>Formas de Pagamento</strong></p>
+
+        <p>
+        <img src="visa_mastercard_pix.png" alt="Cartao Visa" class="cartao">
+        </p>
+
+    </div>
+
+    <div class="quem_somos">
+        <h4>Quem Somos</h4>
+
+        <p>
+        Somos uma empresa consolidada em Uberlândia há mais de 14 anos,
+        oferecendo produtos de qualidade para você.
+        </p>
+
+        <br>
+
+        <a href="quem_somos.html" class="botao_quem_somos">
+        Saiba Mais
+        </a>
+    </div>
+
+    <div class="nossas_redes">
+        <p><strong>Nossas Redes</strong></p>
+
+        <p>
+        <img src="redes_sociais.png" alt="Redes" class="redes_sociais">
+        </p>
+
+        <p>
+            <strong>
+            @osabordaterra;
+            WhatsApp: (34) 555-0123.
+            </strong>
+        </p>
+    </div>
+
+</div>
+    <footer>
+  <p>&copy; L&M Web Design. Todos Direitos Reservados.</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <script src="minha_conta.js" defer></script>
+    <link rel="stylesheet" href="minha_conta.css">
+
+    <title>Minha Conta</title>
+</head>
+<body>
+    
+    <header>
+        <nav>
+
+            <div class="logo_topo">
+                <a href="index.html">
+                <img src="sabor_da_terra_1000.ico" alt="Imagem Maior">
+                
+            </div>
+
+            <div class="logo_home">
+                </a>
+                <a href="index.html">
+                <img src="home.jpg" alt="home">
+                </a>
+            </div>                   
+
+            
+            <div class="menu_direita">
+
+                <div class="item-menu">
+                    <img src="trolly.ico" alt="Carrinho Ico" width="30" height="30">
+                    <a href="meu_carrinho.html" class="bolha-verde">MEU CARRINHO</a>
+                </div>
+
+                <div class="item-menu">
+                    <img src="me.ico" alt="Minha Conta Ico" width="30" height="30">
+                    <a href="minha_conta.html" class="bolha-verde">MINHA CONTA</a>
+                </div>
+
+            </div>
+
+        </nav>
+      
+
+    </header>
+
+    <div class="container-dados">
+        <main>
+
+
+
+            <form>
+
+                <div class ="seus_dados">
+
+                <h2>Cadastro</h2>
+
+                
+                <label for="fname">Nome Completo:</label><br>
+                <input type="text" id="nome" name="fname"><br>
+                <label for="lname">CPF:</label><br>
+                <input type="number" id="cpf" name="lname"><br>
+                <label for="fname">E-Mail:</label><br>
+                <input type="email" id="email" name="fname"><br>
+                <label for="fname">Telefone:</label><br>
+                <input type="tel" id="telefone" name="fname"><br>
+
+                <h2>Endereço</h2>
+
+                <label for="cep">CEP</label><br>
+                <input type="text" id="cep" name="cep" placeholder="00000-000" required><br><br>
+                <label for="rua">Rua / Avenida</label><br>
+                <input type="text" id="rua" name="rua" required><br><br>
+                <label for="numero">Número</label><br>
+                <input type="text" id="numero" name="numero" required><br><br>
+                <label for="complemento">Complemento</label><br>
+                <input type="text" id="complemento" name="complemento" required><br><br>
+
+
+                <label for="bairro">Bairro de Uberlândia</label><br>
+                <select id="bairro" name="bairro" required>
+                <option value="">Selecione</option>
+                <option>Centro</option>
+                <option>Fundinho</option>
+                <option>Nossa Senhora Aparecida</option>
+                <option>Martins</option>
+                <option>Osvaldo Rezende</option>
+                <option>Bom Jesus</option>
+                <option>Brasil</option>
+                <option>Cazeca</option>
+                <option>Lídice</option>
+                <option>Daniel Fonseca</option>
+                <option>Tabajaras</option>
+                <option>Presidente Roosevelt</option>
+                <option>Jardim Brasília</option>
+                <option>São José</option>
+                <option>Marta Helena</option>
+                <option>Pacaembu</option>
+                <option>Santa Rosa</option>
+                <option>Residencial Gramado</option>
+                <option>Nossa Senhora das Graças</option>
+                <option>Minas Gerais</option>
+                <option>Distrito Industrial</option>
+                <option>Maravilha</option>
+                <option>Jaraguá</option>
+                <option>Planalto</option>
+                <option>Chácaras Tubalina</option>
+                <option>Chácaras Panorama</option>
+                <option>Luizote de Freitas</option>
+                <option>Jardim das Palmeiras</option>
+                <option>Jardim Patrícia</option>
+                <option>Jardim Holanda</option>
+                <option>Jardim Europa</option>
+                <option>Jardim Canaã</option>
+                <option>Mansour</option>
+                <option>Dona Zulmira</option>
+                <option>Taiaman</option>
+                <option>Guarani</option>
+                <option>Tocantins</option>
+                <option>Morada do Sol</option>
+                <option>Monte Hebron</option>
+                <option>Residencial Pequis</option>
+                <option>Tubalina</option>
+                <option>Cidade Jardim</option>
+                <option>Nova Uberlândia</option>
+                <option>Patrimônio</option>
+                <option>Morada da Colina</option>
+                <option>Vigilato Pereira</option>
+                <option>Saraiva</option>
+                <option>Lagoinha</option>
+                <option>Carajás</option>
+                <option>Pampulha</option>
+                <option>Jardim Karaíba</option>
+                <option>Jardim Inconfidência</option>
+                <option>Santa Luzia</option>
+                <option>Granada</option>
+                <option>São Jorge</option>
+                <option>Laranjeiras</option>
+                <option>Shopping Park</option>
+                <option>Jardim Sul</option>
+                <option>Gávea</option>
+                <option>Santa Mônica</option>
+                <option>Tibery</option>
+                <option>Segismundo Pereira</option>
+                <option>Umuarama</option>
+                <option>Alto Umuarama</option>
+                <option>Custódio Pereira</option>
+                <option>Aclimação</option>
+                <option>Mansões Aeroporto</option>
+                <option>Alvorada</option>
+                <option>Novo Mundo</option>
+                <option>Morumbi</option>
+                <option>Residencial Integração</option>
+                <option>Morada dos Pássaros</option>
+                <option>Jardim Ipanema</option>
+                <option>Portal do Vale</option>
+                <option>Granja Marileusa</option>
+                <option>Grand Ville</option>
+                </select><br><br>
+
+                <button type="button" id="salvar">Salvar</button>
+            </form>
+
+        </main>  
+        <section class="dados-salvos">
+            <div>
+                <h2>Dados Salvos</h2>
+                <p><strong>Nome:</strong> <span id="mostrarNome"></span></p>
+                <p><strong>CPF:</strong> <span id="mostrarCpf"></span></p>
+                <p><strong>E-mail:</strong> <span id="mostrarEmail"></span></p>                <p><strong>Telefone:</strong> <span id="mostrarTelefone"></span></p>
+                <p><strong>CEP:</strong> <span id="mostrarCep"></span></p>
+                <p><strong>Rua:</strong> <span id="mostrarRua"></span></p>
+                <p><strong>Número:</strong> <span id="mostrarNumero"></span></p>
+                <p><strong>Complemento:</strong> <span id="mostrarComplemento"></span></p>
+                <p><strong>Bairro:</strong> <span id="mostrarBairro"></span></p>
+                <button type="button" id="limpar">Limpar Dados</button>
+            </div>
+
+        </section>  
+    </div>   
+        
+
+    <div id="lista-compras"></div>
+    
+        <footer>
+            <p>&copy; L&M Web Design. Todos Direitos Reservados.</p>
+        </footer>
+    
+</body>
+</html>

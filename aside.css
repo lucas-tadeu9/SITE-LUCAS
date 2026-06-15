@@ -1,0 +1,20 @@
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%; 
+}
+
+aside {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-end; 
+    margin: 0;
+    padding: 0;
+    width: 100%; 
+}
+
+aside img {
+    max-width: 30%; 
+    height: auto;
+    border: 10px; 
+}

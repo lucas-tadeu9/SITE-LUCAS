@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <script src="projeto.js" defer></script>
+    <link rel="stylesheet" href="projeto.css">
+
+    <title>Sabor da Terra</title>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+
+            
+              <div class="logo_topo">
+                <a href="index.html">
+                <img src="sabor_da_terra_1000.ico" alt="Imagem Maior">
+                
+            </div>
+
+            <div class="logo_home">
+                </a>
+                <a href="index.html">
+                <img src="home.jpg" alt="home">
+                </a>
+            </div>
+
+           
+            <div class="pesquisa">
+
+    <img src="lupa3.ico" alt="Lupa" width="30" height="30">
+
+    <input
+        type="text"
+        id="campo-pesquisa"
+        placeholder="Digite o nome do produto"
+    >
+
+    <button onclick="PesquisarProduto()">
+        Pesquisar
+    </button>
+
+</div>
+
+            
+            <div class="menu_direita">
+
+                <div class="item-menu">
+                    <img src="trolly.ico" alt="Carrinho Ico" width="30" height="30">
+                    <a href="meu_carrinho.html" class="bolha-verde">MEU CARRINHO</a>
+                </div>
+
+                <div class="item-menu">
+                    <img src="me.ico" alt="Minha Conta Ico" width="30" height="30">
+                    <a href="minha_conta.html" class="bolha-verde">MINHA CONTA</a>
+                </div>
+
+            </div>
+
+        </nav>
+
+
+        <ul class="lista-horizontal">
+        <li class="lista_colorida"><a href="promocoes.html">PROMOÇÕES</a></li>
+        <li id="todos_produtos_lista"><a href="todos_produtos.html">TODOS PRODUTOS</a></li>
+        <li id="verdura"><a href="verdura.html">VERDURAS</a></li>
+        <li id="fruta"><a href="fruta.html">FRUTAS</a></li>
+        <li id="legume"><a href="legume.html">LEGUMES</a></li>
+        <li id="cogumelo"><a href="cogumelo.html">COGUMELOS</a></li>
+        <li id="ovo"><a href="ovo.html">OVOS</a></li>
+        <li id="cafe/cha"><a href="cafe_cha.html">CAFÉS/CHÁS</a></li>
+        <li id="chocolate"><a href="chocolate.html">CHOCOLATES</a></li>
+        <li id="queijo"><a href="queijo.html">QUEIJOS</a></li>
+        <li id="vinho"><a href="vinho.html">VINHOS</a></li>
+        <li id="outros"><a href="outros.html">OUTROS</a></li>
+        </ul>
+
+    </header>
+
+    <br>
+
+    <div>
+    <h3 id="todos_produtos">VERDURAS</h3>
+    </div>
+
+<br>
+<br>
+
+<main>
+    <div class="coluna">
+
+    
+        <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Alface a Unidade', 6, 'alface_300.png')">
+            
+            <img src="alface_300.png" alt="Alface" class="produto-img">
+            <span class="texto-btn">Alface a Unidade, R$6</span>
+            
+            </button>
+        </div>
+
+        <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Brocolis a Unidade', 8, './IMAGENS_SITE/brocolis_300.png')">
+            <img src="./IMAGENS_SITE/brocolis_300.png" alt="Brocolis" class="produto-img">
+            <span class="texto-btn">Brocolis a Unidade, R$8</span>
+            </button>
+        </div>
+
+       
+
+         <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Couve Flor a Unidade', 10, './IMAGENS_SITE/couverflor_300.png')">
+            <img src="./IMAGENS_SITE/couverflor_300.png" alt="Couve Flor" class="produto-img">
+            <span class="texto-btn">Couve Flor a Unidade, R$10</span>
+            </button>
+        </div>
+
+       <div class="adicionar_ao_carrinho">
+            <button onclick="adicionarAoCarrinho('Coentro 1 Maço', 6, './NOVAS_IMAGENS_SITE/coentro_300.png')">
+            <img src="./NOVAS_IMAGENS_SITE/coentro_300.png" alt="Coentro" class="produto-img">
+            <span class="texto-btn">Coentro 1 Maço, R$6</span>
+            </button>
+        </div>
+
+        
+
+    </div>
+</main>
+
+<br>
+<br>
+<br>
+
+<div class="items_em_baixo">
+
+
+    <div class="pagamento-container">
+        <p><strong>Formas de Pagamento</strong></p>
+
+        <p>
+        <img src="visa_mastercard_pix.png" alt="Cartao Visa" class="cartao">
+        </p>
+
+    </div>
+
+    <div class="quem_somos">
+        <h4>Quem Somos</h4>
+
+        <p>
+        Somos uma empresa consolidada em Uberlândia há mais de 14 anos,
+        oferecendo produtos de qualidade para você.
+        </p>
+
+        <br>
+
+        <a href="./quem_somos/quem_somos.html" class="botao_quem_somos">
+        Saiba Mais
+        </a>
+    </div>
+
+    <div class="nossas_redes">
+        <p><strong>Nossas Redes</strong></p>
+
+        <p>
+        <img src="redes_sociais.png" alt="Redes" class="redes_sociais">
+        </p>
+
+        <p>
+            <strong>
+            @osabordaterra;
+            WhatsApp: (34) 555-0123.
+            </strong>
+        </p>
+    </div>
+
+</div>
+   
+
+    <footer>
+  <p>&copy; L&M Web Design. Todos Direitos Reservados.</p>
+</footer>
+
+</body>
+</html>
